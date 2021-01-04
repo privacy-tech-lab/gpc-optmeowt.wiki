@@ -10,6 +10,6 @@ At the same time, `Enabled` will send Do Not Sell signals to all of your visited
 ***
 
 
-### Why does OptMeowt log me out of Google/Facebook/GitHub, etc.?
+### Why does OptMeowt cause me to log out of Google/Facebook/GitHub, etc.?
 
 If you remove a given domain from the Domain List from within the popup and refresh the page, you may find that the site you are on may log you out if you are signed in. This is most likely an intentionally designed feature of the website you are using. A change in signals set by our extension can trigger a security response from the site that will log you out for your safety. 
