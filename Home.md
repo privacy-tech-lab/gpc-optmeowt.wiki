@@ -1,4 +1,4 @@
-# Welcome to the OptMeowt Wiki! 🐱🐾
+# Welcome to the OptMeowt Wiki 🐈🐾
 
 Please feel free to take a look at our documentation in the sidebar. If you would like to see if a quirk you find is a bug or if it is something that has already been addressed, please check out our `FAQ \ Known quirks` page to the right. 
 
