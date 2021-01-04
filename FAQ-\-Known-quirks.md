@@ -1,4 +1,4 @@
-### Why does OptMeowt switch `Enabled`/`Domain List`/`Disabled` to `Domain List` on its own?
+## Why does OptMeowt switch `Enabled`/`Domain List`/`Disabled` to `Domain List` on its own?
 
 (Refers to `Fix possible settings bug that reverts from "enabled" to "domain list"`[#127](https://github.com/privacy-tech-lab/optmeowt-browser-extension/issues/127) )
 
@@ -9,10 +9,10 @@ The reason for this is that the `Domain List` option functions as a customizatio
 At the same time, `Enabled` will send Do Not Sell signals to all of your visited domains, regardless of your `Domain List`. 
 
 
-***
 
 
-### Why does OptMeowt cause me to log out of Google/Facebook/GitHub, etc.?
+
+## Why does OptMeowt cause me to log out of Google/Facebook/GitHub, etc.?
 
 (Refers to `Disabling a site's domain logs you out of that site` [#130](https://github.com/privacy-tech-lab/optmeowt-browser-extension/issues/130) )
 
