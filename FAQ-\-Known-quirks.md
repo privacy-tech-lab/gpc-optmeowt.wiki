@@ -11,9 +11,18 @@ At the same time, `Enabled` will send Do Not Sell signals to all of your visited
 
 
 
-
 ## Why does OptMeowt cause me to log out of Google/Facebook/GitHub, etc.?
 
 (Refers to `Disabling a site's domain logs you out of that site` [#130](https://github.com/privacy-tech-lab/optmeowt-browser-extension/issues/130) )
 
 If you remove a given domain from the Domain List from within the popup and refresh the page, you may find that the site you are on may log you out if you are signed in. This is most likely an intentionally designed feature of the website you are using. A change in signals set by our extension can trigger a security response from the site that will log you out for your safety. 
+
+
+
+
+## Why is there a 404 error on my browser's console about `/.well-known/gpc.json`? 
+
+(Refers to `404 Error When .Well Know Not Found` [#138](https://github.com/privacy-tech-lab/optmeowt-browser-extension/issues/138) )
+
+
+When viewing your browser's console on a site you are sending GPC signals to, a 404 error regarding the site's GPC status file (`/.well-known/gpc.json`), may be shown. Note that this is perfectly normal, and will occur frequently (1) on sites that do not support GPC and (2) may even occur on sites that do respect GPC simply if the website does not host such a (`/.well-known/gpc.json`) file. 
