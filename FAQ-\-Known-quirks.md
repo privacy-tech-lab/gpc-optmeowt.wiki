@@ -15,7 +15,7 @@ At the same time, `Enabled` will send Do Not Sell signals to all of your visited
 
 (Refers to `Disabling a site's domain logs you out of that site` [#130](https://github.com/privacy-tech-lab/optmeowt-browser-extension/issues/130) )
 
-If you remove a given domain from the Domain List from within the popup and refresh the page, you may find that the site you are on may log you out if you are signed in. This is most likely an intentionally designed feature of the website you are using. A change in signals set by our extension can trigger a security response from the site that will log you out for your safety. 
+If you remove a given domain from the Domain List from within the popup and refresh the page, you may find that the site you are on may log you out if you are signed in. This is due to how we clear our placed Do Not Sell signals, in particular, Do Not Sell cookies. It is difficult to distinguish between which cookies are intended to convey your preference for Do Not Sell and which are not, so in order to remove your preference we clear all cookies on the first party domain. 
 
 
 
