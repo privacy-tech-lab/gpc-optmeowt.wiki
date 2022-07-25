@@ -29,4 +29,4 @@ When viewing your browser's console on a site you are sending GPC signals to, a 
 
 ## Why does OptMeowt not send GPC signals to certain sites?
 
-OptMeowt respects individual sites' Content Security Policies. Some sites choose to block our methods of sending opt-out signals, so they will not receive our signals.
+OptMeowt is limited by individual sites' Content Security Policy (CSP). Sites on which OptMeowt is not able to inject a GPC signal can be identified by the browser icon not having the little green ring.
