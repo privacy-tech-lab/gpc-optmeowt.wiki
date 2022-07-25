@@ -27,6 +27,6 @@ If you remove a given domain from the Domain List from within the popup and refr
 
 When viewing your browser's console on a site you are sending GPC signals to, a 404 error regarding the site's GPC status file (`/.well-known/gpc.json`), may be shown. Note that this is perfectly normal, and will occur frequently (1) on sites that do not support GPC and (2) may even occur on sites that do respect GPC simply if the website does not host such a (`/.well-known/gpc.json`) file. 
 
-## Why does OptMeowt not send GPC signals to certain sites?
+## Why is the green ring missing on the OptMeowt browser icon on some sites?
 
-OptMeowt is limited by individual sites' Content Security Policy (CSP). Sites on which OptMeowt is not able to inject a GPC signal can be identified by the browser icon not having the little green ring.
+OptMeowt is limited by individual sites' Content Security Policy (CSP) to send GPC signals. Sites on which OptMeowt is not able to inject a GPC signal can be identified by the browser icon not having the little green ring.
