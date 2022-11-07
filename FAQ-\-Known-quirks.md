@@ -30,3 +30,10 @@ When viewing your browser's console on a site you are sending GPC signals to, a 
 ## Why is the green ring missing on the OptMeowt browser icon on some sites?
 
 OptMeowt is limited by individual sites' Content Security Policy (CSP) to send GPC signals. Sites on which OptMeowt is not able to inject a GPC signal can be identified by the browser icon not having the little green ring.
+
+## Why does OptMeowt enable itself after being disabled?
+
+(Refers to `Extension Enabling Itself` [#372](https://github.com/privacy-tech-lab/gpc-optmeowt/issues/374) )
+
+
+Sometimes when using OptMeowt in a Chrome browser, you may notice that after disabling OptMeowt either in the settings page or on the popup, it becomes enabled again. To ensure that OptMeowt stays disabled in a Chrome browser, you can manually turn it off in Chrome’s extension page (chrome://extensions/).
