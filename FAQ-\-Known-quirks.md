@@ -37,3 +37,10 @@ OptMeowt is limited by individual sites' Content Security Policy (CSP) to send G
 
 
 Sometimes when using OptMeowt in a Chrome browser, you may notice that after disabling OptMeowt either in the settings page or on the popup, it becomes enabled again. To ensure that OptMeowt stays disabled in a Chrome browser, you can manually turn it off in Chrome’s extension page (chrome://extensions/).
+
+## Why does Google Meet display a warning banner?
+
+(Refers to `Google Meet displays a warning banner` [#442](https://github.com/privacy-tech-lab/gpc-optmeowt/issues/442))
+
+When using OptMeowt in a Chrome browser and opening a Google Meet meeting a warning message may display that reads "You have extensions installed that may affect the quality of your call." This is due to how we set the GPC signal with script injections, and will not actually impact the quality of your call. To keep this banner from appearing, you can disable the extension manually on Chrome's extension page (chrome://extensions/).
+
