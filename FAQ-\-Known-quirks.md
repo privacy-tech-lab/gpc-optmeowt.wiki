@@ -44,3 +44,9 @@ Sometimes when using OptMeowt in a Chrome browser, you may notice that after dis
 
 When using OptMeowt in a Chrome browser and opening a Google Meet meeting a warning message may display that reads "You have extensions installed that may affect the quality of your call." This is due to how we set the GPC signal with script injections, and will not actually impact the quality of your call. To keep this banner from appearing, you can disable the extension manually on Chrome's extension page (chrome://extensions/).
 
+## Why does OptMeowt log me out of Watertown Savings Bank?
+
+(Refers to `OptMeowt causes my online bank to LogMeowt` [#441](https://github.com/privacy-tech-lab/gpc-optmeowt/issues/441))
+
+When using the OptMeowt browser extension and logging into Watertown Savings Bank, you may receive an alert that says "For security reasons, your session has ended. Log in again." To avoid this, you can disable the extension manually on Chrome's extension page (chrome://extensions/).
+
