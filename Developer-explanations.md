@@ -1,6 +1,6 @@
 ## How are the GPC signals sent?
 
-The GPC signals can be broken down into a DOM signal and setting headers. Our DOM signal is being set by a content script that injects a script to set `navigator.globalPrivacyControl` to `true`. When a user wishes to opt-in to sales, that specific domain is added to `exclude_matches` for the content script, resulting in the DOM signal not being added. Our headers are done with an alternative method. Using `declarativeNetRequest`, we set a static universal rule that adds the `Sec-GPC` and `DNT` headers, both with a value of `1`. When a user chooses to opt back in, we create a site-specific dynamic rule that immediately removes these headers.
+The GPC signals can be broken down into a DOM signal and setting headers. Our DOM signal is being set by a content script that injects a script to set `navigator.globalPrivacyControl` to `true`. When a user wishes to opt-in to sales, that specific domain is added to `exclude_matches` for the content script, resulting in the DOM signal not being added. Our header is done with an alternative method. Using `declarativeNetRequest`, we set a static universal rule that adds the `Sec-GPC` header with a value of `1`. When a user chooses to opt back in, we create a site-specific dynamic rule that immediately removes this header.
 
 ## How are 3rd party domains loaded on the popup?
 
