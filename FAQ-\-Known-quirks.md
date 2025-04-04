@@ -13,14 +13,6 @@ The reason for this is that the `Domain List` option functions as a customizatio
 
 At the same time, `Enabled` will send Do Not Sell signals to all of your visited domains, regardless of your `Domain List`. 
 
-
-## Why does OptMeowt cause me to log out of Google/Facebook/GitHub, etc.?
-
-(Refers to `Disabling a site's domain logs you out of that site` [#130](https://github.com/privacy-tech-lab/optmeowt-browser-extension/issues/130) )
-
-If you remove a given domain from the Domain List from within the popup and refresh the page, you may find that the site you are on may log you out if you are signed in. This is due to how we clear our placed Do Not Sell signals, in particular, Do Not Sell cookies. It is difficult to distinguish between which cookies are intended to convey your preference for Do Not Sell and which are not, so in order to remove your preference we clear all cookies on the first party domain. 
-
-
 ## Why is there a 404 error on my browser's console about `/.well-known/gpc.json`? 
 
 (Refers to `404 Error When .Well Know Not Found` [#138](https://github.com/privacy-tech-lab/optmeowt-browser-extension/issues/138) )
