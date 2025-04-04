@@ -1,6 +1,6 @@
 ## Is it possible that OptMeowt causes some sites to not load properly? What can I do?
 
-Yes, that is possible. As OptMeowt is injecting a Global Privacy Control signal, a Do Not Track signal, and opt out cookies into sites it may be that some sites will not load properly. As a temporary fix, you can disable OptMeowt on such sites. In addition, we would appreciate if you could let us know of such sites and [file an issue](https://github.com/privacy-tech-lab/gpc-optmeowt/issues). 
+Yes, that is possible. As OptMeowt is injecting a Global Privacy Control signal, and opt out cookies into sites it may be that some sites will not load properly. As a temporary fix, you can disable OptMeowt on such sites. In addition, we would appreciate if you could let us know of such sites and [file an issue](https://github.com/privacy-tech-lab/gpc-optmeowt/issues). 
 
 
 ## Why does OptMeowt switch `Enabled`/`Domain List`/`Disabled` to `Domain List` on its own?
