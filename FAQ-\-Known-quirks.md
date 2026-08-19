@@ -45,3 +45,9 @@ When using OptMeowt in a Chrome browser and opening a Google Meet meeting a warn
 
 When using the OptMeowt browser extension and logging into Watertown Savings Bank, you may receive an alert that says "For security reasons, your session has ended. Log in again." To avoid this, you can disable the extension manually on Chrome's extension page (chrome://extensions/).
 
+
+## Why does OptMeowt no longer display compliance results for New Jersey?
+
+(Refers to `Remove NJ state UI and any logic from OptMeowt and update readme accordingly` [#613](https://github.com/privacy-tech-lab/gpc-optmeowt/issues/613))
+
+In older versions of OptMeowt (< 6.3.0), compliance results were available for 4 states: CA, CO, CT, and NJ. We ended support for NJ after discovering that our NJ VPN was actually providing a NY IP address. This caused IP geolocation tools to treat the connection as coming from NY and meant that the NJ compliance results were of a misleading origin. To avoid providing a false impression of website compliance, we decided that the newer versions of OptMeowt (>= 6.3.0) would no longer display compliance results for NJ.
